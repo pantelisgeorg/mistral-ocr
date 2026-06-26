@@ -13,13 +13,12 @@ lets you chat with the content using `Gemini and Ollama local models`.
 - Chat over the extracted content with a selectable backend:
   - **Google Gemini / Gemma** — pick from a dropdown (`gemini-2.0-flash`, `gemini-1.5-flash`, `gemini-1.5-pro`, `gemma-3-27b-it`)
   - **Ollama (local)** — auto-discovers models installed on your local Ollama server
-- API keys via sidebar or environment / `.env`
+- API keys entered in the sidebar (no `.env` needed)
 
 ## Setup
 
 ```bash
 pip install -r requirements.txt
-cp .env.example .env   # optional — or paste keys in the sidebar
 ```
 
 Get keys from:
